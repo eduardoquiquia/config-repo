@@ -1,0 +1,6 @@
+resilience4j:
+  retry:
+    instances:
+      pedidoRetry:
+        maxAttempts: 3
+        waitDuration: 1s
